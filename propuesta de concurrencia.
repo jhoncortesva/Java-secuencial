@@ -1,0 +1,2 @@
+Para mejorarlo con concurrencia, es posible manejar o procesar las solicitudes alternamente para ahorrar tiempo y recursos.
+Al utilizar los threads (o hilos) por cada tarea, éstas acaban antes sin la necesidad de esperar por cada una
